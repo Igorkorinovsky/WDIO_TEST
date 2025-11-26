@@ -1,0 +1,54 @@
+ Title: Successful sign in with valid credentials
+ Preconditions: The user already registered
+
+ Steps: 1.Go to https://github.com
+        2. Click "Sign in" button
+        3. Enter valid username and password
+        4. Click Login button
+
+Expected Result: The user Successfully logged in 
+
+
+ Title: Should show error if username already exist
+
+ Steps: 1.Go to https://github.com
+        2. Click "Sign up" button
+        3. Enter email,password,username
+        4. Chooser yourcountry region 
+        5. Click Create Account button
+
+Expected Result: Error: "The username already exists"
+
+
+
+ Title: The search field should find data
+
+ Steps: 1.Go to https://github.com
+        2. Click "Search" field
+        3. Enter google
+        4. Press Enter
+        
+Expected Result: Should show list with name google
+
+
+
+ Title: The Contact sales button is clickable
+
+ Steps: 1.Go to https://github.com
+        2. Click Platform
+        3. Click Actions
+        4. Hover mouse at Contact sales button
+        5. Click Contact sales button
+        
+Expected Result: The user is able click Contact sales button and should open new window 
+
+
+
+ Title: The error message if the user tries to sign in with  non-registered credentials
+
+ Steps: 1.Go to https://github.com
+        2. Click "Sign in" button
+        3. Enter invalid username and password
+        4. Click Login button
+        
+Expected Result: Error: This username is not registered.
